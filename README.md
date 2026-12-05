@@ -15,6 +15,14 @@ Read faster. Remember more. No installs. No accounts. No data leaves your browse
 
 <a href="https://blaze-reader-neon.vercel.app"><strong>→ Try it live</strong></a>
 
+<br /><br />
+
+<img src="assets/demo.gif" alt="Blaze Reader flashing words with a highlighted focal letter while adaptive speed ramps up" width="720" />
+
+<br />
+
+<img src="assets/home.png" alt="Blaze Reader home screen with pasted text and reading settings" width="480" />
+
 </div>
 
 ---
